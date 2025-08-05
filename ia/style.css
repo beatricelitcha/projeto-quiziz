@@ -1,0 +1,51 @@
+
+:root{
+    --cor-fundo: #FFF7D6;
+    --cor-principal: #FF9E4C;
+    --cor-secundaria: #FFD166;
+    --cor-destaque: #06D6A0;
+    --cor-texto: #333;
+  }
+  
+  body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .caixa-principal{
+    background-color: var(--cor-principal);
+    border: 5px solid var(--cor-destaque);
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  h1{
+    color: var(--cor-destaque);
+    font-size: 1.8em;
+  }
+  
+  button {
+    background-color: var(--cor-destaque);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background-color: #04a67d;
+  }
+  
+  
